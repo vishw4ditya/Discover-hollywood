@@ -57,13 +57,6 @@ export default function OnboardingWelcome() {
           Shows, Events, Dining, Shopping and Stories from the Heart of Hollywood.
         </p>
 
-        {/* Pagination Dots */}
-        <div className="flex items-center justify-center gap-1.5 mb-5">
-          <span className="w-2 h-2 rounded-full bg-[#FFFFFF]" />
-          <span className="w-1.5 h-1.5 rounded-full bg-white/40" />
-          <span className="w-1.5 h-1.5 rounded-full bg-white/40" />
-        </div>
-
         <button
           onClick={() => navigate('/')}
           className="w-full bg-[#D8AE68] hover:bg-[#e1ba78] active:scale-[0.99] text-[#291B1C] font-semibold text-sm py-3.5 rounded-full flex items-center justify-center gap-2 shadow-lg transition cursor-pointer"
