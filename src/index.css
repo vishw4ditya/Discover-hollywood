@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --dh-burgundy: #42101E;
+    --dh-burgundy-dark: #65182B;
+    --dh-cream: #F5EBDD;
+    --dh-gold: #D8AE68;
+    --dh-brown: #291B1C;
+    --dh-white: #FFFFFF;
+    --dh-muted: #887B70;
+    --dh-divider: #E6D9C8;
+  }
+
+  body {
+    font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #42101E;
+    color: #291B1C;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-serif-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Hide scrollbars cleanly across desktop, tablet, and phone viewports */
+*,
+*::before,
+*::after,
+html,
+body,
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+*::-webkit-scrollbar,
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+#app-scroll-container {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+}
+
+/* Desktop/PC smartphone frame presentation (handles Windows DPI scaling & narrower PC windows,
+   while keeping touchscreens like mobile phones and tablets full-screen without a frame) */
+.dh-desktop-only {
+  display: none;
+}
+.dh-desktop-only-block {
+  display: none;
+}
+@media (min-width: 1024px), (min-width: 640px) and (hover: hover) and (pointer: fine) {
+  .dh-desktop-bg {
+    background-color: #2A0912;
+    background-image: radial-gradient(ellipse at top, #561527 0%, #2A0912 65%, #18040A 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    overflow: hidden;
+  }
+  .dh-phone-frame {
+    position: relative !important;
+    inset: auto !important;
+    width: 393px !important;
+    height: 852px !important;
+    max-height: 92vh !important;
+    border-radius: 48px !important;
+    border: 10px solid #171717 !important;
+    box-shadow: 0 30px 90px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(216, 174, 104, 0.22) !important;
+  }
+  .dh-desktop-only {
+    display: flex;
+  }
+  .dh-desktop-only-block {
+    display: block;
+  }
+}
+
+/* Leaflet dark map container overrides */
+.leaflet-container {
+  background: #1a1215;
+  font-family: 'Roboto', sans-serif;
+}
+.leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(88%) contrast(92%) sepia(18%);
+}
+.leaflet-control-attribution {
+  font-size: 9px !important;
+  background: rgba(23, 23, 23, 0.7) !important;
+  color: #aaa !important;
+}
+.leaflet-control-attribution a {
+  color: #D8AE68 !important;
+}

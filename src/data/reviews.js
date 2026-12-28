@@ -1,0 +1,67 @@
+export const INITIAL_REVIEWS = [
+  {
+    id: 'rev-1',
+    venueId: 'pantages-theatre',
+    venueTitle: 'Hamilton — The Musical',
+    type: 'Audience',
+    author: 'Emily Carter',
+    avatar: 'https://www.discoverhollywood.com/wp-content/uploads/2026/12/Sky-Paley.jpg',
+    rating: 5.0,
+    date: '2 days ago',
+    comment:
+      'A breathtaking production! The performances, music, and staging at the Pantages were absolutely world-class.',
+    isDemo: true,
+  },
+  {
+    id: 'rev-2',
+    venueId: 'pantages-theatre',
+    venueTitle: 'Hamilton — The Musical',
+    type: 'Audience',
+    author: 'Mark Wilson',
+    avatar: 'https://www.discoverhollywood.com/wp-content/uploads/2026/11/Harrison-New.jpg',
+    rating: 4.5,
+    date: '4 days ago',
+    comment:
+      'A must-see in Hollywood. Truly a landmark show of the season, and the Art Deco interior makes the night unforgettable.',
+    isDemo: true,
+  },
+  {
+    id: 'rev-3',
+    venueId: 'pantages-theatre',
+    venueTitle: "Disney's The Lion King",
+    type: 'Critics',
+    author: 'Discover Hollywood Critic',
+    avatar: 'https://www.discoverhollywood.com/wp-content/uploads/2026/11/Dann-Florek-Jamie-Pierce-Matthew-Scott-Montgomery-Sharon-Lawrence.jpg',
+    rating: 5.0,
+    date: 'Dec 23, 2026',
+    comment:
+      'Visually dazzling and emotionally resonant. The ensemble choreography and puppetry fill the Pantages stage with pure theatrical magic.',
+    isDemo: false,
+  },
+  {
+    id: 'rev-4',
+    venueId: 'musso-frank-grill',
+    venueTitle: 'Musso & Frank Grill',
+    type: 'Critics',
+    author: 'Discover Hollywood Dining',
+    avatar: 'https://www.discoverhollywood.com/wp-content/uploads/2024/05/original_images_image_mKWQgoseh.jpg',
+    rating: 4.8,
+    date: '1 week ago',
+    comment:
+      'Over a century of Hollywood culinary history. Impeccable tableside service, crisp martinis, and the unmistakable charm of Old Hollywood.',
+    isDemo: false,
+  },
+  {
+    id: 'rev-5',
+    venueId: 'vista-theatre',
+    venueTitle: 'The Vista Theatre',
+    type: 'Audience',
+    author: 'Sophia Martinez',
+    avatar: 'https://www.discoverhollywood.com/wp-content/uploads/2026/12/Real-Women.jpg',
+    rating: 4.9,
+    date: '2 weeks ago',
+    comment:
+      'Nothing compares to seeing a 35mm print at The Vista. Cozy velvet seats, great concessions, and pure movie-lover energy.',
+    isDemo: true,
+  },
+];
