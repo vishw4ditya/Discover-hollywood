@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Sparkles, Utensils, MapPin, BookOpen, Route } from 'lucide-react';
 import { ARTICLES } from '../../data/articles';
 import { PLACES } from '../../data/places';
+import logoImg from '../../assets/logo.png';
 
 const HERO_SLIDES = [
   {
@@ -59,9 +60,9 @@ export default function HomePage() {
           className="flex items-center cursor-pointer"
         >
           <img
-            src="https://www.discoverhollywood.com/wp-content/uploads/2025/06/Discover-Hwd-Logo-Lg-0025177.webp"
-            alt="Discover Hollywood Logo"
-            className="h-9 w-auto object-contain rounded-sm"
+            src={logoImg}
+            alt="Discover Hollywood Magazine"
+            className="h-9 w-auto object-contain"
           />
         </div>
         <button
@@ -107,9 +108,8 @@ export default function HomePage() {
               <button
                 key={idx}
                 onClick={() => setHeroIdx(idx)}
-                className={`h-1.5 rounded-full transition-all cursor-pointer ${
-                  heroIdx === idx ? 'w-4 bg-[#D8AE68]' : 'w-1.5 bg-white/50'
-                }`}
+                className={`h-1.5 rounded-full transition-all cursor-pointer ${heroIdx === idx ? 'w-4 bg-[#D8AE68]' : 'w-1.5 bg-white/50'
+                  }`}
                 aria-label={`Slide ${idx + 1}`}
               />
             ))}

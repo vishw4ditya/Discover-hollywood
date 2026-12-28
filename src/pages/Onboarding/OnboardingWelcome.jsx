@@ -65,7 +65,7 @@ export default function OnboardingWelcome() {
         </div>
 
         <button
-          onClick={() => navigate('/onboarding/newsletter')}
+          onClick={() => navigate('/')}
           className="w-full bg-[#D8AE68] hover:bg-[#e1ba78] active:scale-[0.99] text-[#291B1C] font-semibold text-sm py-3.5 rounded-full flex items-center justify-center gap-2 shadow-lg transition cursor-pointer"
         >
           <span>Get Started</span>
